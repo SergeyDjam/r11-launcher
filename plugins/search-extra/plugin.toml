@@ -1,0 +1,7 @@
+id = "search-extra"
+name = "Extra search runners"
+version = "0.46.0"
+api_version = 1
+kind = "search-runner"
+icon = "system-search"
+capabilities = ["read:/usr/share/applications"]

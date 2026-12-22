@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=r11 Launcher
+Comment=Lightweight launcher for R11 desktops
+Exec=r11-launcher
+Icon=r11-launcher
+Terminal=false
+Categories=Utility;DesktopEnvironment;
+StartupNotify=false

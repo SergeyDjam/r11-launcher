@@ -1,0 +1,36 @@
+[package]
+name = "r11-app"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "r11-launcher entry point, CLI and runtime"
+
+[[bin]]
+name = "r11-launcher"
+path = "src/main.rs"
+
+[dependencies]
+r11-core.workspace = true
+r11-config.workspace = true
+r11-catalog.workspace = true
+r11-recent.workspace = true
+r11-places.workspace = true
+r11-documents.workspace = true
+r11-search.workspace = true
+r11-timeline.workspace = true
+r11-layout.workspace = true
+r11-ui.workspace = true
+r11-platform.workspace = true
+r11-dbus.workspace = true
+r11-tray.workspace = true
+r11-plugin.workspace = true
+r11-i18n.workspace = true
+r11-render.workspace = true
+r11-icons.workspace = true
+toml.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
+wat.workspace = true
+image.workspace = true

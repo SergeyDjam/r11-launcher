@@ -1,0 +1,15 @@
+id = "de-kde"
+name = "KDE integration"
+version = "0.46.0"
+api_version = 1
+kind = "de-integration"
+icon = "kde"
+capabilities = [
+    "read:/usr/share/backgrounds",
+    "run:kmenuedit",
+    "run:klook",
+    "dbus:org.kde.ksmserver",
+    "dbus:org.kde.screensaver",
+    "dbus:org.kde.KRunner",
+    "config:write",
+]

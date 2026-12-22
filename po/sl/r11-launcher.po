@@ -1,0 +1,356 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# 
+# Translators:
+#   <jlp@holodeck1.com>, 2011.
+# Jure Repinc <jlp@holodeck1.com>, 2011.
+msgid ""
+msgstr ""
+"Project-Id-Version: Simple Welcome\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2012-12-06 11:27+0400\n"
+"PO-Revision-Date: 2012-12-06 07:36+0000\n"
+"Last-Translator: Julia Mineeva <julia.mineeva@osinit.ru>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: sl\n"
+"Plural-Forms: nplurals=4; plural=(n%100==1 ? 0 : n%100==2 ? 1 : n%100==3 || n%100==4 ? 2 : 3)\n"
+
+#: src/main.cpp:40 src/main.cpp:47
+msgid "ROSA Desktop Application Launcher"
+msgstr "Zaganjalnik programov namizja ROSA"
+
+#: src/main.cpp:49
+msgid "Copyright 2010-2012, ROSALab"
+msgstr ""
+
+#: src/main.cpp:50
+msgid "Alexander Skakov"
+msgstr ""
+
+#: src/main.cpp:51 src/main.cpp:54 src/main.cpp:57 src/main.cpp:60
+#: src/main.cpp:63
+msgid "Author"
+msgstr "Avtor"
+
+#: src/main.cpp:53
+msgid "Evgeniy Augin"
+msgstr ""
+
+#: src/main.cpp:56
+msgid "Sergey Borovkov"
+msgstr ""
+
+#: src/main.cpp:59
+msgid "Julia Mineeva"
+msgstr ""
+
+#: src/main.cpp:62
+msgid "Aleksey Yermakov"
+msgstr "Aleksey Yermakov"
+
+#: src/main.cpp:69
+msgid "Silent run. Hide application window after start."
+msgstr ""
+
+#: src/qml/WelcomeTab.qml:18 src/qml/IconGridView.qml:86
+msgid "Recent Applications"
+msgstr "Nedavni programi"
+
+#: src/qml/WelcomeTab.qml:25
+msgid "Places"
+msgstr "Mesta"
+
+#: src/qml/WelcomeTab.qml:32
+msgid "Recent Documents"
+msgstr "Nedavni dokumenti"
+
+#: src/qml/BottomBar.qml:80
+msgid "Welcome"
+msgstr "Dobrodošli"
+
+#: src/qml/BottomBar.qml:90
+msgid "Applications"
+msgstr "Programi"
+
+#: src/qml/BottomBar.qml:100
+msgid "TimeFrame"
+msgstr "Časovnica"
+
+#: src/qml/timeframe/SocialSendMessage.qml:109
+msgid "Write message"
+msgstr ""
+
+#: src/qml/timeframe/SocialSendMessage.qml:209
+#: src/qml/timeframe/SocialSendMessage.qml:218
+#: src/qml/timeframe/SocialSendMessage.qml:372
+msgid "What do you think about?"
+msgstr ""
+
+#: src/qml/timeframe/SocialSendMessage.qml:337
+msgid "Send"
+msgstr ""
+
+#: src/qml/timeframe/SocialGalleryItem.qml:151
+#: src/qml/timeframe/SocialCloudItem.qml:233
+msgid "Audio: "
+msgstr ""
+
+#: src/qml/timeframe/SocialGalleryItem.qml:181
+#: src/qml/timeframe/SocialCloudItem.qml:265
+msgid "Video: "
+msgstr ""
+
+#: src/qml/timeframe/SocialGalleryItem.qml:279
+#: src/qml/timeframe/SocialCloudItem.qml:327
+#: src/qml/timeframe/CommentsEditBox.qml:76
+#: src/qml/timeframe/CommentsEditBox.qml:101
+msgid "Write comment..."
+msgstr ""
+
+#: src/qml/timeframe/SocialGalleryItem.qml:375
+#: src/qml/timeframe/SocialCloudItem.qml:463
+msgid "in"
+msgstr ""
+
+#: src/qml/timeframe/TimeFrameTab.qml:48 src/qml/timeframe/TimeFrameTab.qml:72
+msgid "All"
+msgstr ""
+
+#: src/qml/timeframe/TimeFrameTab.qml:50 src/qml/timeframe/TimeFrameTab.qml:74
+msgid "Images"
+msgstr ""
+
+#: src/qml/timeframe/TimeFrameTab.qml:52 src/qml/timeframe/TimeFrameTab.qml:76
+msgid "Video"
+msgstr "VIDEO"
+
+#: src/qml/timeframe/TimeFrameTab.qml:54 src/qml/timeframe/TimeFrameTab.qml:78
+msgid "Documents"
+msgstr ""
+
+#: src/qml/timeframe/TimeFrameTab.qml:56 src/qml/timeframe/TimeFrameTab.qml:80
+msgid "Manage Networks"
+msgstr ""
+
+#: src/qml/timeframe/TimeFrameTab.qml:266
+msgid "My Local Documents"
+msgstr ""
+
+#: src/qml/timeframe/TimeFrameTab.qml:338
+msgid "Social Networking Sites"
+msgstr ""
+
+#: src/qml/timeframe/TimeFrameTab.qml:433
+msgid "Baloo is disabled. You can enable it in the KDE Control Centre"
+msgstr ""
+
+#: src/qml/timeframe/TimeFrameTab.qml:467
+msgid "Enable..."
+msgstr ""
+
+#: src/qml/timeframe/SocialAuthorization.qml:68
+msgid "Logout"
+msgstr ""
+
+#: src/qml/timeframe/SocialAuthorization.qml:68
+msgid "Login"
+msgstr ""
+
+#: src/qml/timeframe/TimeScale.qml:8
+msgid "JAN"
+msgstr "JAN"
+
+#: src/qml/timeframe/TimeScale.qml:8
+msgid "FEB"
+msgstr "FEB"
+
+#: src/qml/timeframe/TimeScale.qml:8
+msgid "MAR"
+msgstr "MAR"
+
+#: src/qml/timeframe/TimeScale.qml:8
+msgid "APR"
+msgstr "APR"
+
+#: src/qml/timeframe/TimeScale.qml:8
+msgid "MAY"
+msgstr "MAJ"
+
+#: src/qml/timeframe/TimeScale.qml:9
+msgid "JUN"
+msgstr ""
+
+#: src/qml/timeframe/TimeScale.qml:9
+msgid "JUL"
+msgstr ""
+
+#: src/qml/timeframe/TimeScale.qml:9
+msgid "AUG"
+msgstr "AVG"
+
+#: src/qml/timeframe/TimeScale.qml:9
+msgid "SEP"
+msgstr "SEP"
+
+#: src/qml/timeframe/TimeScale.qml:9
+msgid "OCT"
+msgstr "OKT"
+
+#: src/qml/timeframe/TimeScale.qml:9
+msgid "NOV"
+msgstr "NOV"
+
+#: src/qml/timeframe/TimeScale.qml:9
+msgid "DEC"
+msgstr "DEC"
+
+#: src/qml/timeframe/TimeScale.qml:14
+msgid "UND"
+msgstr ""
+
+#: src/qml/timeframe/SocialBottomBar.qml:89
+msgid "Like"
+msgstr ""
+
+#: src/qml/timeframe/SocialBottomBar.qml:105
+msgid "Unlike"
+msgstr ""
+
+#: src/qml/timeframe/SocialBottomBar.qml:129
+msgid "Hide comments"
+msgstr ""
+
+#: src/qml/timeframe/SocialBottomBar.qml:129
+msgid "Show comments"
+msgstr ""
+
+#: src/qml/timeframe/SocialImage.qml:37
+msgid "Image is currently not available"
+msgstr ""
+
+#: rosa-starter/src/rosa-starter.cpp:80
+msgid "Edit Applications..."
+msgstr ""
+
+#: facebook-timeframe-plugin/facebookmodule.cpp:64
+msgid "Facebook"
+msgstr ""
+
+#: vkontakte-timeframe-plugin/vkontaktemodule.cpp:64
+msgid "VKontakte"
+msgstr ""
+
+
+
+#: r11-launcher UI additions (0.28-0.29)
+msgid "No media indexed"
+msgstr "Ni indeksiranih predstavnostnih vsebin"
+
+msgid "Social networks are not implemented in this build"
+msgstr "Družbena omrežja v tej gradnji niso implementirana"
+
+msgid "VKontakte: social networks are not implemented (stub plugin)"
+msgstr "VKontakte: družbena omrežja niso implementirana (nadomestni vtičnik)"
+
+msgid "Facebook: social networks are not implemented (stub plugin)"
+msgstr "Facebook: družbena omrežja niso implementirana (nadomestni vtičnik)"
+
+msgid "Manage Networks: social plugins are not connected in this build"
+msgstr "Upravljanje omrežij: družbeni vtičniki v tej gradnji niso povezani"
+
+msgid "Plugins"
+msgstr "Vtičniki"
+
+msgid "No plugins discovered"
+msgstr "Ni najdenih vtičnikov"
+
+msgid "enabled"
+msgstr "omogočeno"
+
+msgid "disabled"
+msgstr "onemogočeno"
+
+msgid "no wasm"
+msgstr "brez wasm"
+
+msgid "Up/Down select · Left/Right fold · Space toggle · Esc close"
+msgstr "Gor/dol izberi · Levo/desno zloži · Presledek preklopi · Esc zapri"
+
+msgid "Configuration error"
+msgstr "Napaka konfiguracije"
+
+msgctxt "KFile System Bookmarks"
+msgid "Home"
+msgstr "Domača mapa"
+
+msgctxt "KFile System Bookmarks"
+msgid "Desktop"
+msgstr "Namizje"
+
+msgctxt "KFile System Bookmarks"
+msgid "Documents"
+msgstr "Dokumenti"
+
+msgctxt "KFile System Bookmarks"
+msgid "Downloads"
+msgstr "Prenosi"
+
+msgctxt "KFile System Bookmarks"
+msgid "Music"
+msgstr "Glasba"
+
+msgctxt "KFile System Bookmarks"
+msgid "Pictures"
+msgstr "Slike"
+
+msgctxt "KFile System Bookmarks"
+msgid "Videos"
+msgstr "Videoposnetki"
+
+msgctxt "KFile System Bookmarks"
+msgid "Trash"
+msgstr "Smeti"
+
+msgctxt "KFile System Bookmarks"
+msgid "Root"
+msgstr "Koren"
+
+msgctxt "KFile System Bookmarks"
+msgid "Network"
+msgstr "Omrežje"
+
+msgctxt "KFile System Bookmarks"
+msgid "Remote"
+msgstr "Oddaljeni viri"
+
+#: r11-search runners and r11-tray DBusMenu additions (0.35.0)
+msgid "Shell"
+msgstr "Ukazna vrstica"
+
+msgid "Web Search"
+msgstr "Spletno iskanje"
+
+msgid "Plugin"
+msgstr "Vtičnik"
+
+msgid "Run command"
+msgstr "Zaženi ukaz"
+
+msgid "Open / Close"
+msgstr "Odpri / Zapri"
+
+msgid "Lock Screen"
+msgstr "Zakleni zaslon"
+
+msgid "Log Out"
+msgstr "Odjava"
+
+msgid "Quit"
+msgstr "Končaj"
+
+msgid "Application Launcher"
+msgstr "Zaganjalnik aplikacij"

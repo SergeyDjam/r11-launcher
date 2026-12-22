@@ -1,0 +1,7 @@
+id = "import-rosa-launcher"
+name = "Import rosa-launcher config"
+version = "0.46.0"
+api_version = 1
+kind = "import"
+icon = "document-import"
+capabilities = ["read:/home", "config:write"]

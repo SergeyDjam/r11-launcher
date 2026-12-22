@@ -1,0 +1,66 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/r11-core",
+    "crates/r11-config",
+    "crates/r11-layout",
+    "crates/r11-catalog",
+    "crates/r11-recent",
+    "crates/r11-places",
+    "crates/r11-documents",
+    "crates/r11-search",
+    "crates/r11-timeline",
+    "crates/r11-render",
+    "crates/r11-icons",
+    "crates/r11-ui",
+    "crates/r11-platform",
+    "crates/r11-i18n",
+    "crates/r11-plugin",
+    "crates/r11-tray",
+    "crates/r11-dbus",
+    "crates/r11-app",
+]
+exclude = ["plugins-src/social-stub"]
+
+[workspace.package]
+version = "0.46.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+authors = ["r11-launcher contributors"]
+
+[workspace.dependencies]
+r11-core = { path = "crates/r11-core", version = "0.46.0" }
+r11-config = { path = "crates/r11-config", version = "0.46.0" }
+r11-layout = { path = "crates/r11-layout", version = "0.46.0" }
+r11-catalog = { path = "crates/r11-catalog", version = "0.46.0" }
+r11-recent = { path = "crates/r11-recent", version = "0.46.0" }
+r11-places = { path = "crates/r11-places", version = "0.46.0" }
+r11-documents = { path = "crates/r11-documents", version = "0.46.0" }
+r11-search = { path = "crates/r11-search", version = "0.46.0" }
+r11-timeline = { path = "crates/r11-timeline", version = "0.46.0" }
+r11-render = { path = "crates/r11-render", version = "0.46.0" }
+r11-icons = { path = "crates/r11-icons", version = "0.46.0" }
+r11-ui = { path = "crates/r11-ui", version = "0.46.0" }
+r11-platform = { path = "crates/r11-platform", version = "0.46.0" }
+r11-i18n = { path = "crates/r11-i18n", version = "0.46.0" }
+r11-plugin = { path = "crates/r11-plugin", version = "0.46.0" }
+r11-tray = { path = "crates/r11-tray", version = "0.46.0" }
+r11-dbus = { path = "crates/r11-dbus", version = "0.46.0" }
+
+serde = { version = "1", features = ["derive"] }
+toml = "0.8"
+quick-xml = "0.36"
+image = { version = "=0.25.10", default-features = false, features = ["png", "jpeg"] }
+resvg = "0.45"
+cosmic-text = "0.14"
+fontdb = "=0.16.2"
+wasmi = { version = "0.46", default-features = false, features = ["std"] }
+wat = "1"
+x11rb = { version = "=0.13.2", default-features = false, features = ["randr", "render", "shape", "shm", "xfixes", "xkb"] }
+zbus = { version = "=3.15.2", default-features = false, features = ["async-io"] }
+tempfile = "3"
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true

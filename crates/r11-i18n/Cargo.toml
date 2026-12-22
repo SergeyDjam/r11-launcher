@@ -1,0 +1,17 @@
+[package]
+name = "r11-i18n"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "GNU gettext .mo loader and locale helpers for r11-launcher"
+
+[[bin]]
+name = "r11-mo-compile"
+path = "src/bin/r11-mo-compile.rs"
+
+[dependencies]
+r11-config.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

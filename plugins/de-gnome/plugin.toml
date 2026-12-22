@@ -1,0 +1,12 @@
+id = "de-gnome"
+name = "GNOME integration"
+version = "0.46.0"
+api_version = 1
+kind = "de-integration"
+icon = "gnome"
+capabilities = [
+    "read:/usr/share/backgrounds",
+    "dbus:org.gnome.ScreenSaver",
+    "dbus:org.gnome.SessionManager",
+    "config:write",
+]

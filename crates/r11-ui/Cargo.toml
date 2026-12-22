@@ -1,0 +1,22 @@
+[package]
+name = "r11-ui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "Launcher UI state and 0.1.0 software-rendered shell for r11-launcher"
+
+[dependencies]
+r11-core.workspace = true
+r11-layout.workspace = true
+r11-render.workspace = true
+r11-icons.workspace = true
+r11-search.workspace = true
+r11-timeline.workspace = true
+r11-i18n.workspace = true
+cosmic-text.workspace = true
+
+[dev-dependencies]
+r11-catalog.workspace = true
+tempfile.workspace = true
+fontdb.workspace = true

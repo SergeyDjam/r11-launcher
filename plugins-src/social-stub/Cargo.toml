@@ -1,0 +1,15 @@
+[package]
+name = "social-stub-plugin"
+version = "0.46.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "Pure-Rust generator for the sandboxed WASM social stub plugin"
+
+[[bin]]
+name = "social-stub-plugin"
+path = "src/main.rs"
+
+[dependencies]
+wat = "1"
+
+[workspace]

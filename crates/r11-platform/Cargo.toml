@@ -1,0 +1,11 @@
+[package]
+name = "r11-platform"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "Pure-Rust X11 platform layer (x11rb, no libX11) for r11-launcher"
+
+[dependencies]
+r11-render.workspace = true
+x11rb.workspace = true

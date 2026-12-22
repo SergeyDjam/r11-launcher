@@ -1,0 +1,17 @@
+[package]
+name = "r11-icons"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "Pure-Rust image loading, XDG icon themes, backgrounds and user face for r11-launcher"
+
+[dependencies]
+r11-core.workspace = true
+r11-config.workspace = true
+r11-render.workspace = true
+image.workspace = true
+resvg.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

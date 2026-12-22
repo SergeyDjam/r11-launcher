@@ -1,0 +1,18 @@
+[package]
+name = "r11-plugin"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "Plugin API foundation, manifests, permissions and social stubs for r11-launcher"
+
+[dependencies]
+r11-core.workspace = true
+r11-config.workspace = true
+serde.workspace = true
+toml.workspace = true
+wasmi.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
+wat.workspace = true

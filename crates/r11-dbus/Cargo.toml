@@ -1,0 +1,11 @@
+[package]
+name = "r11-dbus"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "Pure-Rust D-Bus interface (zbus): single instance IPC and session actions"
+
+[dependencies]
+r11-core.workspace = true
+zbus.workspace = true

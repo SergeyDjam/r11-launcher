@@ -1,0 +1,355 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# 
+# Translators:
+#   <yochenhsieh@xuite.net>, 2011.
+msgid ""
+msgstr ""
+"Project-Id-Version: Simple Welcome\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2012-12-06 11:27+0400\n"
+"PO-Revision-Date: 2012-12-06 07:36+0000\n"
+"Last-Translator: Julia Mineeva <julia.mineeva@osinit.ru>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_TW\n"
+"Plural-Forms: nplurals=1; plural=0\n"
+
+#: src/main.cpp:40 src/main.cpp:47
+msgid "ROSA Desktop Application Launcher"
+msgstr "ROSA 桌面應用程式啟動器"
+
+#: src/main.cpp:49
+msgid "Copyright 2010-2012, ROSALab"
+msgstr ""
+
+#: src/main.cpp:50
+msgid "Alexander Skakov"
+msgstr ""
+
+#: src/main.cpp:51 src/main.cpp:54 src/main.cpp:57 src/main.cpp:60
+#: src/main.cpp:63
+msgid "Author"
+msgstr "作者"
+
+#: src/main.cpp:53
+msgid "Evgeniy Augin"
+msgstr ""
+
+#: src/main.cpp:56
+msgid "Sergey Borovkov"
+msgstr ""
+
+#: src/main.cpp:59
+msgid "Julia Mineeva"
+msgstr ""
+
+#: src/main.cpp:62
+msgid "Aleksey Yermakov"
+msgstr "Aleksey Yermakov"
+
+#: src/main.cpp:69
+msgid "Silent run. Hide application window after start."
+msgstr ""
+
+#: src/qml/WelcomeTab.qml:18 src/qml/IconGridView.qml:86
+msgid "Recent Applications"
+msgstr "最近使用的程式"
+
+#: src/qml/WelcomeTab.qml:25
+msgid "Places"
+msgstr "位置"
+
+#: src/qml/WelcomeTab.qml:32
+msgid "Recent Documents"
+msgstr "最近的文件"
+
+#: src/qml/BottomBar.qml:80
+msgid "Welcome"
+msgstr "歡迎"
+
+#: src/qml/BottomBar.qml:90
+msgid "Applications"
+msgstr "應用程式"
+
+#: src/qml/BottomBar.qml:100
+msgid "TimeFrame"
+msgstr "時間軸"
+
+#: src/qml/timeframe/SocialSendMessage.qml:109
+msgid "Write message"
+msgstr ""
+
+#: src/qml/timeframe/SocialSendMessage.qml:209
+#: src/qml/timeframe/SocialSendMessage.qml:218
+#: src/qml/timeframe/SocialSendMessage.qml:372
+msgid "What do you think about?"
+msgstr ""
+
+#: src/qml/timeframe/SocialSendMessage.qml:337
+msgid "Send"
+msgstr ""
+
+#: src/qml/timeframe/SocialGalleryItem.qml:151
+#: src/qml/timeframe/SocialCloudItem.qml:233
+msgid "Audio: "
+msgstr ""
+
+#: src/qml/timeframe/SocialGalleryItem.qml:181
+#: src/qml/timeframe/SocialCloudItem.qml:265
+msgid "Video: "
+msgstr ""
+
+#: src/qml/timeframe/SocialGalleryItem.qml:279
+#: src/qml/timeframe/SocialCloudItem.qml:327
+#: src/qml/timeframe/CommentsEditBox.qml:76
+#: src/qml/timeframe/CommentsEditBox.qml:101
+msgid "Write comment..."
+msgstr ""
+
+#: src/qml/timeframe/SocialGalleryItem.qml:375
+#: src/qml/timeframe/SocialCloudItem.qml:463
+msgid "in"
+msgstr ""
+
+#: src/qml/timeframe/TimeFrameTab.qml:48 src/qml/timeframe/TimeFrameTab.qml:72
+msgid "All"
+msgstr ""
+
+#: src/qml/timeframe/TimeFrameTab.qml:50 src/qml/timeframe/TimeFrameTab.qml:74
+msgid "Images"
+msgstr ""
+
+#: src/qml/timeframe/TimeFrameTab.qml:52 src/qml/timeframe/TimeFrameTab.qml:76
+msgid "Video"
+msgstr "影片"
+
+#: src/qml/timeframe/TimeFrameTab.qml:54 src/qml/timeframe/TimeFrameTab.qml:78
+msgid "Documents"
+msgstr ""
+
+#: src/qml/timeframe/TimeFrameTab.qml:56 src/qml/timeframe/TimeFrameTab.qml:80
+msgid "Manage Networks"
+msgstr ""
+
+#: src/qml/timeframe/TimeFrameTab.qml:266
+msgid "My Local Documents"
+msgstr ""
+
+#: src/qml/timeframe/TimeFrameTab.qml:338
+msgid "Social Networking Sites"
+msgstr ""
+
+#: src/qml/timeframe/TimeFrameTab.qml:433
+msgid "Baloo is disabled. You can enable it in the KDE Control Centre"
+msgstr ""
+
+#: src/qml/timeframe/TimeFrameTab.qml:467
+msgid "Enable..."
+msgstr ""
+
+#: src/qml/timeframe/SocialAuthorization.qml:68
+msgid "Logout"
+msgstr ""
+
+#: src/qml/timeframe/SocialAuthorization.qml:68
+msgid "Login"
+msgstr ""
+
+#: src/qml/timeframe/TimeScale.qml:8
+msgid "JAN"
+msgstr "1月"
+
+#: src/qml/timeframe/TimeScale.qml:8
+msgid "FEB"
+msgstr "2月"
+
+#: src/qml/timeframe/TimeScale.qml:8
+msgid "MAR"
+msgstr "3月"
+
+#: src/qml/timeframe/TimeScale.qml:8
+msgid "APR"
+msgstr "4月"
+
+#: src/qml/timeframe/TimeScale.qml:8
+msgid "MAY"
+msgstr "5月"
+
+#: src/qml/timeframe/TimeScale.qml:9
+msgid "JUN"
+msgstr ""
+
+#: src/qml/timeframe/TimeScale.qml:9
+msgid "JUL"
+msgstr ""
+
+#: src/qml/timeframe/TimeScale.qml:9
+msgid "AUG"
+msgstr "8月"
+
+#: src/qml/timeframe/TimeScale.qml:9
+msgid "SEP"
+msgstr "9月"
+
+#: src/qml/timeframe/TimeScale.qml:9
+msgid "OCT"
+msgstr "10月"
+
+#: src/qml/timeframe/TimeScale.qml:9
+msgid "NOV"
+msgstr "11月"
+
+#: src/qml/timeframe/TimeScale.qml:9
+msgid "DEC"
+msgstr "12月"
+
+#: src/qml/timeframe/TimeScale.qml:14
+msgid "UND"
+msgstr ""
+
+#: src/qml/timeframe/SocialBottomBar.qml:89
+msgid "Like"
+msgstr ""
+
+#: src/qml/timeframe/SocialBottomBar.qml:105
+msgid "Unlike"
+msgstr ""
+
+#: src/qml/timeframe/SocialBottomBar.qml:129
+msgid "Hide comments"
+msgstr ""
+
+#: src/qml/timeframe/SocialBottomBar.qml:129
+msgid "Show comments"
+msgstr ""
+
+#: src/qml/timeframe/SocialImage.qml:37
+msgid "Image is currently not available"
+msgstr ""
+
+#: rosa-starter/src/rosa-starter.cpp:80
+msgid "Edit Applications..."
+msgstr ""
+
+#: facebook-timeframe-plugin/facebookmodule.cpp:64
+msgid "Facebook"
+msgstr ""
+
+#: vkontakte-timeframe-plugin/vkontaktemodule.cpp:64
+msgid "VKontakte"
+msgstr ""
+
+
+
+#: r11-launcher UI additions (0.28-0.29)
+msgid "No media indexed"
+msgstr "沒有已索引的媒體"
+
+msgid "Social networks are not implemented in this build"
+msgstr "此版本未實作社群網路"
+
+msgid "VKontakte: social networks are not implemented (stub plugin)"
+msgstr "VKontakte：此版本未實作社群網路（佔位外掛）"
+
+msgid "Facebook: social networks are not implemented (stub plugin)"
+msgstr "Facebook：此版本未實作社群網路（佔位外掛）"
+
+msgid "Manage Networks: social plugins are not connected in this build"
+msgstr "管理網路：此版本未連接社群外掛"
+
+msgid "Plugins"
+msgstr "外掛"
+
+msgid "No plugins discovered"
+msgstr "找不到外掛"
+
+msgid "enabled"
+msgstr "已啟用"
+
+msgid "disabled"
+msgstr "已停用"
+
+msgid "no wasm"
+msgstr "無 wasm"
+
+msgid "Up/Down select · Left/Right fold · Space toggle · Esc close"
+msgstr "上/下 選擇 · 左/右 折疊 · 空白鍵 切換 · Esc 關閉"
+
+msgid "Configuration error"
+msgstr "設定錯誤"
+
+msgctxt "KFile System Bookmarks"
+msgid "Home"
+msgstr "個人資料夾"
+
+msgctxt "KFile System Bookmarks"
+msgid "Desktop"
+msgstr "桌面"
+
+msgctxt "KFile System Bookmarks"
+msgid "Documents"
+msgstr "文件"
+
+msgctxt "KFile System Bookmarks"
+msgid "Downloads"
+msgstr "下載"
+
+msgctxt "KFile System Bookmarks"
+msgid "Music"
+msgstr "音樂"
+
+msgctxt "KFile System Bookmarks"
+msgid "Pictures"
+msgstr "圖片"
+
+msgctxt "KFile System Bookmarks"
+msgid "Videos"
+msgstr "影片"
+
+msgctxt "KFile System Bookmarks"
+msgid "Trash"
+msgstr "垃圾桶"
+
+msgctxt "KFile System Bookmarks"
+msgid "Root"
+msgstr "根目錄"
+
+msgctxt "KFile System Bookmarks"
+msgid "Network"
+msgstr "網路"
+
+msgctxt "KFile System Bookmarks"
+msgid "Remote"
+msgstr "遠端資源"
+
+#: r11-search runners and r11-tray DBusMenu additions (0.35.0)
+msgid "Shell"
+msgstr "命令列"
+
+msgid "Web Search"
+msgstr "網路搜尋"
+
+msgid "Plugin"
+msgstr "外掛"
+
+msgid "Run command"
+msgstr "執行指令"
+
+msgid "Open / Close"
+msgstr "開啟 / 關閉"
+
+msgid "Lock Screen"
+msgstr "鎖定螢幕"
+
+msgid "Log Out"
+msgstr "登出"
+
+msgid "Quit"
+msgstr "結束"
+
+msgid "Application Launcher"
+msgstr "應用程式啟動器"

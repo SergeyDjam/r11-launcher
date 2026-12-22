@@ -1,0 +1,7 @@
+id = "social-stub"
+name = "Social stub"
+version = "0.46.0"
+api_version = 1
+kind = "social"
+icon = "network-workgroup"
+capabilities = []

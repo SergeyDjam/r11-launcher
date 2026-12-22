@@ -1,0 +1,10 @@
+(module
+  (memory (export "memory") 1)
+  (data (i32.const 0) "status=ok\nrunner=web\ncaption=Search the web\nurl=https://duckduckgo.com/?q={query}\ndescription=Open web search\n")
+  (func (export "r11_api_version") (result i32) i32.const 1)
+  (func (export "r11_call") (param i32) (result i32) i32.const 0)
+  (func (export "r11_request_ptr") (result i32) i32.const 1024)
+  (func (export "r11_request_cap") (result i32) i32.const 1024)
+  (func (export "r11_response_ptr") (result i32) i32.const 0)
+  (func (export "r11_response_len") (result i32) i32.const 110)
+)

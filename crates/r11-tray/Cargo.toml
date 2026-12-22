@@ -1,0 +1,15 @@
+[package]
+name = "r11-tray"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "StatusNotifierItem tray/panel icon (pure Rust, zbus) for r11-launcher"
+
+[dependencies]
+r11-core.workspace = true
+r11-dbus.workspace = true
+r11-i18n.workspace = true
+zbus.workspace = true
+zvariant = "=3.15.2"
+x11rb.workspace = true

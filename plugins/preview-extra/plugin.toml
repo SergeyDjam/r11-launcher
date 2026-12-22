@@ -1,0 +1,7 @@
+id = "preview-extra"
+name = "Preview handlers"
+version = "0.46.0"
+api_version = 1
+kind = "preview"
+icon = "image-x-generic"
+capabilities = ["run:pdftoppm", "run:ffmpeg"]

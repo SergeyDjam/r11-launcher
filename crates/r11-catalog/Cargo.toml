@@ -1,0 +1,13 @@
+[package]
+name = "r11-catalog"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "XDG .desktop catalog, menus and process launching"
+
+[dependencies]
+r11-core.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
