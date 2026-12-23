@@ -32,6 +32,11 @@ jobs:
             sudo apt-get install -y dbus
           fi
 
+      - name: Generate WASM plugins
+        run: |
+          cargo run --release --locked --manifest-path plugins-src/extra-plugins/Cargo.toml
+          cargo run --release --locked --manifest-path plugins-src/social-stub/Cargo.toml
+
       - name: Format
         run: cargo fmt --all -- --check
 
@@ -74,6 +79,11 @@ jobs:
         uses: dtolnay/rust-toolchain@stable
         with:
           targets: ${{ matrix.target }}
+
+      - name: Generate WASM plugins
+        run: |
+          cargo run --release --locked --manifest-path plugins-src/extra-plugins/Cargo.toml
+          cargo run --release --locked --manifest-path plugins-src/social-stub/Cargo.toml
 
       - name: Configure linker
         if: matrix.linker != ''
@@ -119,6 +129,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Install Rust toolchain
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Generate WASM plugins
+        run: |
+          cargo run --release --locked --manifest-path plugins-src/extra-plugins/Cargo.toml
+          cargo run --release --locked --manifest-path plugins-src/social-stub/Cargo.toml
+
       - name: Install cross
         uses: taiki-e/install-action@v2
         with:
@@ -155,6 +173,11 @@ jobs:
 
       - name: Install build tools
         run: apk add --no-cache build-base rust cargo tar coreutils
+
+      - name: Generate WASM plugins
+        run: |
+          cargo run --release --locked --manifest-path plugins-src/extra-plugins/Cargo.toml
+          cargo run --release --locked --manifest-path plugins-src/social-stub/Cargo.toml
 
       - name: Build static musl (Alpine)
         run: cargo build --release --locked --workspace

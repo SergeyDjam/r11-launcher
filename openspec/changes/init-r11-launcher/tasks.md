@@ -9,6 +9,8 @@
   артефакты `r11-launcher-<target>` и `r11-mo-compile-<target>`.
 - [x] Удалены rabf-специфичные job'ы (`native-tls-vendored`, self-hosted
   riscv64/loongarch64, экспериментальные musl-цели).
+- [x] Все CI-job'ы генерируют `plugins/*/plugin.wasm` из `plugins-src`
+  перед сборкой (чистый checkout без бинарников WASM).
 - [x] Версия 0.47.0, CHANGELOG/README/openspec/spec/манифесты/планы.
 
 ## Completed in 0.46.0

@@ -37,6 +37,15 @@ CI адаптирован под `r11-launcher`.
   rabf-специфичные job'ы (`native-tls-vendored`, self-hosted
   riscv64/loongarch64, экспериментальные musl-цели) удалены.
 
+### Fixed
+
+- **Сборка в чистом checkout:** все job'ы CI (`test`, `build-gnu`,
+  `build-musl-static`, `build-alpine`) перед сборкой генерируют
+  `plugins/*/plugin.wasm` через `plugins-src/extra-plugins` и
+  `plugins-src/social-stub` (`cargo run --release --locked --manifest-path`),
+  иначе `include_bytes!` в `r11-plugin` падал с `No such file or directory`;
+  команды добавлены в README, `.gitignore` игнорирует вложенные `target/`.
+
 ### Changed
 
 - Версия workspace, пакета и плагинов — `0.47.0`; обновлены

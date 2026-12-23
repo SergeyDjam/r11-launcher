@@ -300,6 +300,11 @@ fallback-значения; домашний `Hidden=true` скрывает си�
 Требуется Rust (edition 2021) и Cargo.
 
 ```sh
+# WASM-плагины встраиваются в r11-plugin при компиляции; в чистом checkout
+# бинарники plugins/*/plugin.wasm генерируются из plugins-src:
+cargo run --release --locked --manifest-path plugins-src/extra-plugins/Cargo.toml
+cargo run --release --locked --manifest-path plugins-src/social-stub/Cargo.toml
+
 cargo build --release --offline
 cargo test --workspace --offline
 cargo clippy --workspace --all-targets --offline -- -D warnings

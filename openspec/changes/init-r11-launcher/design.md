@@ -9,7 +9,10 @@
   clippy), GNU cross builds (x86_64/i686/aarch64), static musl builds
   via `cross` (x86_64/i686/aarch64/armv7), native Alpine 3.24 build/tests,
   and tag-triggered GitHub Release publishing both `r11-launcher` and
-  `r11-mo-compile` binaries per target plus `SHA256SUMS`.
+  `r11-mo-compile` binaries per target plus `SHA256SUMS`. Every build/test
+  job first runs `plugins-src/extra-plugins` and `plugins-src/social-stub`
+  generators to create the embedded `plugins/*/plugin.wasm` files in a
+  clean checkout.
 
 ## 0.46.0 additions
 
