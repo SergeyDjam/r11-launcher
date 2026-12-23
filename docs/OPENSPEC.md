@@ -12,7 +12,7 @@
 
 ### 1.2. What Changes
 
-- Новый продукт/пакет `r11-launcher` `Version: 0.46.0`, `Release: 1` (без Epoch): бинарник `/usr/bin/r11-launcher`, ресурсы `/usr/share/r11-launcher/assets`, плагины `/usr/share/r11-launcher/plugins`, переводы с доменом `r11-launcher` (13 локалей), `.desktop`, D-Bus `org.r11.Launcher`.
+- Новый продукт/пакет `r11-launcher` `Version: 0.47.0`, `Release: 1` (без Epoch): бинарник `/usr/bin/r11-launcher`, ресурсы `/usr/share/r11-launcher/assets`, плагины `/usr/share/r11-launcher/plugins`, переводы с доменом `r11-launcher` (13 локалей), `.desktop`, D-Bus `org.r11.Launcher`.
 - Ядро на чистом Rust: UI-рантайм и порт всех 58 QML-компонентов эталона, программный рендерер с полным набором графических эффектов, X11 через `x11rb`, D-Bus через `zbus`, каталог приложений, недавние приложения/места/документы, базовый поиск (3 раннера), базовый локальный Timeframe с собственным индексом, конфигурация TOML, трей/иконка в панели (SNI + XEmbed + dock).
 - Плагинная система без FFI: WASM-плагины (`wasmi`), манифест, версионированный API, права/лимиты, типы расширений `social`, `search-runner`, `preview`, `timeline-source`, `de-integration`, `action`, `import`.
 - Базовые плагины: `social-stub` (VK/Facebook как заглушки, без сети/OAuth/токенов), `de-kde`, `de-gnome`, `preview-extra`, `media-video` (внешний процесс), `search-extra`, `import-rosa-launcher`.
@@ -94,7 +94,7 @@
 **Purpose:** CLI, одиночный экземпляр, горячая клавиша, окно, фокус, сессия, размеры.
 
 #### Requirement: CLI и одиночный экземпляр (REQ-SHELL-01)
-Система SHALL поддерживать `r11-launcher`, `-s|--silent`, `--toggle`, `--plugins`, `--help`, `--version` (0.46.0); регистрировать D-Bus `org.r11.Launcher` `/org/r11/Launcher` с методами `Toggle()`, `Show()`, `Hide()`; повторный запуск SHALL переключать видимость без создания второго окна; при недоступности D-Bus — блокировка через lock-файл.
+Система SHALL поддерживать `r11-launcher`, `-s|--silent`, `--toggle`, `--plugins`, `--help`, `--version` (0.47.0); регистрировать D-Bus `org.r11.Launcher` `/org/r11/Launcher` с методами `Toggle()`, `Show()`, `Hide()`; повторный запуск SHALL переключать видимость без создания второго окна; при недоступности D-Bus — блокировка через lock-файл.
 
 ##### Scenario: Первый запуск
 - **WHEN** `r11-launcher` запущен и экземпляра нет
@@ -568,7 +568,7 @@
 - **THEN** нарушения отсутствуют (только системная glibc/ld-linux допустима)
 
 #### Requirement: Пакет и состав (REQ-PKG-03)
-Пакет SHALL называться `r11-launcher`, `Version: 0.46.0`, `Release: 1`, без `Epoch`; устанавливать `/usr/bin/r11-launcher`, `/usr/share/r11-launcher/assets/*`, `/usr/share/r11-launcher/plugins/*.wasm` (+ `plugin.toml`), `/usr/share/applications/r11-launcher.desktop`, переводы `r11-launcher.mo` (13 локалей); QML и C++-код не входят; BuildRequires — rust/cargo; обязательные Requires без Qt/KDE/GTK.
+Пакет SHALL называться `r11-launcher`, `Version: 0.47.0`, `Release: 1`, без `Epoch`; устанавливать `/usr/bin/r11-launcher`, `/usr/share/r11-launcher/assets/*`, `/usr/share/r11-launcher/plugins/*.wasm` (+ `plugin.toml`), `/usr/share/applications/r11-launcher.desktop`, переводы `r11-launcher.mo` (13 локалей); QML и C++-код не входят; BuildRequires — rust/cargo; обязательные Requires без Qt/KDE/GTK.
 
 ##### Scenario: Проверка состава
 - **WHEN** выполняются `rpm -qlp` и `rpmlint`
@@ -619,7 +619,7 @@ SHALL быть автоматизированы unit, golden, контрактн
 ### Phase 1. Ядро оболочки и рендера
 - [ ] 1.1 Cargo-workspace, `rust-toolchain.toml`, `Cargo.lock`, `cargo vendor`, линтеры/тесты, запрет `unsafe`/FFI в CI.
 - [ ] 1.2 `r11-platform`: X11-окно без рамки, геометрия экрана с курсором, EWMH, фокус/закрытие/события, смена мониторов/рабочей области, ввод (клавиатура/мышь/колесо), XGrabKey `Alt+F1` + `BadAccess`.
-- [ ] 1.3 `r11-dbus`: сервис `org.r11.Launcher` (`Toggle`/`Show`/`Hide`), одиночный экземпляр/lock-файл, CLI (`-s`, `--version` 0.46.0, `--plugins`), logind/сессия.
+- [ ] 1.3 `r11-dbus`: сервис `org.r11.Launcher` (`Toggle`/`Show`/`Hide`), одиночный экземпляр/lock-файл, CLI (`-s`, `--version` 0.47.0, `--plugins`), logind/сессия.
 - [ ] 1.4 `r11-config`: TOML-конфиг, XDG-пути, stacks/positions/opacity, атомарная запись/`.bak`.
 - [ ] 1.5 `r11-layout` (SizesCalculator), профиль пользователя, фон.
 - [ ] 1.6 `r11-render` (ARGB/SHM, tiny-skia, текст, SVG/PNG/XPM, эффекты: DropShadow/Blur/Opacity/скругления/тени, Smooth-масштабирование, кэши) и `r11-ui-runtime` (дерево, layout, состояния/привязки, анимации, фокус, события, таймеры).
@@ -656,8 +656,8 @@ SHALL быть автоматизированы unit, golden, контрактн
 - [ ] 5.6 Управление плагинами (`--plugins`, UI-список/права/включение), тесты песочницы/совместимости/прав/битых модулей.
 - [ ] 5.7 Интеграционные проверки: ядро без плагинов; плагины в KDE4/Plasma5/GNOME/XFCE; заглушки соцсетей.
 
-### Phase 6. Сборка и упаковка 0.46.0
-- [ ] 6.1 `r11-launcher.spec`: `Version: 0.46.0`, `Release: 1`, BuildRequires rust/cargo, `%files` (бинарник, assets, плагины `.wasm`+манифесты, `.desktop`, переводы), Requires без Qt/KDE/GTK.
+### Phase 6. Сборка и упаковка 0.47.0
+- [ ] 6.1 `r11-launcher.spec`: `Version: 0.47.0`, `Release: 1`, BuildRequires rust/cargo, `%files` (бинарник, assets, плагины `.wasm`+манифесты, `.desktop`, переводы), Requires без Qt/KDE/GTK.
 - [ ] 6.2 Переводы: домен `r11-launcher`, 55 msgid, 13 локалей; загрузчик `.mo`; проверка локалей.
 - [ ] 6.3 Офлайн-сборка в ABF R11.1 (Rust + wasm target + vendor); `rpmlint`, `rpm -qlp`, `ldd`, проверка отсутствия FFI/`unsafe`/`*-sys`.
 - [ ] 6.4 Установка/удаление на чистом R11.1; тестовая матрица KDE4/Plasma5/GNOME/XFCE.

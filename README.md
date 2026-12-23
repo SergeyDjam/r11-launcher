@@ -9,9 +9,16 @@
 - OpenSpec: [`docs/OPENSPEC.md`](docs/OPENSPEC.md), [`openspec/project.md`](openspec/project.md).
 - История изменений: [`CHANGELOG.md`](CHANGELOG.md).
 
-## Текущий статус — 0.46.0 (кириллица в поиске и переводы)
+## Текущий статус — 0.47.0 (CI под r11-launcher)
 
-Версия 0.46.0 исправляет:
+Версия 0.47.0 добавила GitHub Actions CI (`.github/workflows/ci.yml`):
+`test` (fmt, сборка, тесты с D-Bus, clippy), `build-gnu`
+(x86_64/i686/aarch64), `build-musl-static` (x86_64/i686/aarch64/armv7
+через `cross`), `build-alpine` (Alpine 3.24) и публикацию GitHub Release
+по тегу `v*` с `SHA256SUMS`; артефакты — `r11-launcher-<target>` и
+`r11-mo-compile-<target>`.
+
+Версия 0.46.0 исправила:
 - **Ввод в поиске на русской/другой раскладке:** инициализируется XKB
   (`xkb_use_extension`) и активная группа клавиатуры реально учитывается
   при выборе keysym; раньше `xkb_get_state` получал `BadAccess`, группа
@@ -299,7 +306,13 @@ cargo clippy --workspace --all-targets --offline -- -D warnings
 cargo fmt --all -- --check
 ```
 
-Офлайн-сборка использует локальный кэш крейтов; в CI/сборочном окружении R11.1 крейты вендорятся (`cargo vendor`).
+Офлайн-сборка использует локальный кэш крейтов; в сборочном окружении R11.1 крейты вендорятся (`cargo vendor`).
+
+CI (`.github/workflows/ci.yml`) проверяет форматирование, сборку, тесты и clippy
+на Ubuntu, собирает GNU-бинарники (`x86_64`, `i686`, `aarch64`), статические
+musl-бинарники (`x86_64`, `i686`, `aarch64`, `armv7` через `cross`) и
+нативную сборку в Alpine, а по тегу `v*` публикует GitHub Release с
+`r11-launcher-<target>`, `r11-mo-compile-<target>` и `SHA256SUMS`.
 
 ## Использование
 
@@ -307,7 +320,7 @@ cargo fmt --all -- --check
 r11-launcher                 # показать окно
 r11-launcher -s              # скрытый старт (автозапуск)
 r11-launcher --toggle        # переключить запущенный экземпляр (D-Bus / Unix-сокет)
-r11-launcher --version       # r11-launcher 0.44.0
+r11-launcher --version       # r11-launcher 0.47.0
 r11-launcher --help
 r11-launcher --plugins
 r11-launcher --plugin-manager  # UI-менеджер плагинов (или F2 в окне)

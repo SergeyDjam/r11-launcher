@@ -1,5 +1,16 @@
 # Tasks: init-r11-launcher
 
+## Completed in 0.47.0
+
+- [x] CI `.github/workflows/ci.yml`: `test` (fmt, build, release-тесты
+  через `dbus-run-session`, clippy), `build-gnu` (x86_64/i686/aarch64),
+  `build-musl-static` (`cross`: x86_64/i686/aarch64/armv7),
+  `build-alpine` (Alpine 3.24), `release` по тегу `v*` с `SHA256SUMS`;
+  артефакты `r11-launcher-<target>` и `r11-mo-compile-<target>`.
+- [x] Удалены rabf-специфичные job'ы (`native-tls-vendored`, self-hosted
+  riscv64/loongarch64, экспериментальные musl-цели).
+- [x] Версия 0.47.0, CHANGELOG/README/openspec/spec/манифесты/планы.
+
 ## Completed in 0.46.0
 
 - [x] XKB: `xkb_use_extension(1, 0)` при создании окна, `xkb_get_state`
@@ -585,7 +596,7 @@
 - [x] Документация (`README`, `docs/TZ.md`, `docs/OPENSPEC.md`), `CHANGELOG.md`,
   SemVer-политика, шаблоны `packaging/`, манифесты `plugins/`.
 
-## Next (0.47.0+, приоритет — базовый функционал)
+## Next (приоритет — базовый функционал)
 
 - [ ] TimeFrame: проверка инлайн-видео с реальным `ffmpeg`, полировка
   соцзаглушки.

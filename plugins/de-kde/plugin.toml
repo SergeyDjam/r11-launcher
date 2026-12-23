@@ -1,6 +1,6 @@
 id = "de-kde"
 name = "KDE integration"
-version = "0.46.0"
+version = "0.47.0"
 api_version = 1
 kind = "de-integration"
 icon = "kde"

@@ -73,7 +73,7 @@ fn version_and_help() {
     let env = Env::new();
     let out = env.run(&["--version"]);
     assert!(out.status.success());
-    assert_eq!(stdout(&out).trim(), "r11-launcher 0.46.0");
+    assert_eq!(stdout(&out).trim(), "r11-launcher 0.47.0");
     let out = env.run(&["-h"]);
     assert!(out.status.success());
     let text = stdout(&out);
@@ -182,7 +182,7 @@ fn dump_plugins_discovers_manifest() {
     fs::create_dir_all(&plugin_dir).unwrap();
     fs::write(
         plugin_dir.join("plugin.toml"),
-        "id = \"de-kde\"\nname = \"KDE Integration\"\nversion = \"0.46.0\"\napi_version = 1\nkind = \"de-integration\"\ncapabilities = [\"run:kmenuedit\", \"dbus:org.kde.KRunner\"]\n",
+        "id = \"de-kde\"\nname = \"KDE Integration\"\nversion = \"0.47.0\"\napi_version = 1\nkind = \"de-integration\"\ncapabilities = [\"run:kmenuedit\", \"dbus:org.kde.KRunner\"]\n",
     )
     .unwrap();
     // A broken manifest is reported but does not break discovery.
@@ -196,7 +196,7 @@ fn dump_plugins_discovers_manifest() {
     let out = env.run(&["--plugins"]);
     assert!(out.status.success(), "stderr: {}", stderr(&out));
     let text = stdout(&out);
-    assert!(text.contains("de-kde\tKDE Integration\t0.46.0\tde-integration\tenabled=false"));
+    assert!(text.contains("de-kde\tKDE Integration\t0.47.0\tde-integration\tenabled=false"));
     assert!(text.contains("ungranted=run:kmenuedit,dbus:org.kde.KRunner"));
     assert!(text.contains("error\t"));
 }
@@ -208,7 +208,7 @@ fn plugin_management_cli_updates_config() {
     fs::create_dir_all(&plugin_dir).unwrap();
     fs::write(
         plugin_dir.join("plugin.toml"),
-        "id = \"de-kde\"\nname = \"KDE Integration\"\nversion = \"0.46.0\"\napi_version = 1\nkind = \"de-integration\"\ncapabilities = [\"run:kmenuedit\", \"dbus:org.kde.KRunner\"]\n",
+        "id = \"de-kde\"\nname = \"KDE Integration\"\nversion = \"0.47.0\"\napi_version = 1\nkind = \"de-integration\"\ncapabilities = [\"run:kmenuedit\", \"dbus:org.kde.KRunner\"]\n",
     )
     .unwrap();
     let out = env.run(&["--plugin-enable", "de-kde"]);
@@ -222,7 +222,7 @@ fn plugin_management_cli_updates_config() {
     assert!(out.status.success(), "stderr: {}", stderr(&out));
     let out = env.run(&["--plugins"]);
     let text = stdout(&out);
-    assert!(text.contains("de-kde\tKDE Integration\t0.46.0\tde-integration\tenabled=true"));
+    assert!(text.contains("de-kde\tKDE Integration\t0.47.0\tde-integration\tenabled=true"));
     assert!(text.contains("ungranted=dbus:org.kde.KRunner"));
     // Revoke the grant and disable the plugin.
     let out = env.run(&["--plugin-revoke", "de-kde", "run:kmenuedit"]);

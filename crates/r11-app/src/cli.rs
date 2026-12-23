@@ -215,6 +215,6 @@ mod tests {
 
     #[test]
     fn version_is_workspace_version() {
-        assert!(version_text().starts_with("r11-launcher 0.46.0"));
+        assert!(version_text().starts_with("r11-launcher 0.47.0"));
     }
 }

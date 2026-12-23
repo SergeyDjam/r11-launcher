@@ -1,6 +1,6 @@
 Summary:	r11-launcher — pure-Rust application launcher
 Name:		r11-launcher
-Version:	0.46.0
+Version:	0.47.0
 Release:	1
 License:	GPL-3.0-or-later
 Group:		Graphical desktop/Other
@@ -40,6 +40,9 @@ target/release/r11-mo-compile po %{buildroot}%{_datadir}/locale r11-launcher
 %{_datadir}/r11-launcher/plugins
 
 %changelog
+* Tue Dec 22 2026 r11-launcher contributors - 0.47.0-1
+- 0.47.0: GitHub Actions CI adapted for r11-launcher (fmt/build/clippy, D-Bus tests, GNU and musl cross builds, Alpine build, tag release artifacts).
+
 * Tue Dec 22 2026 r11-launcher contributors - 0.46.0-1
 - 0.46.0: initialize XKB (xkb_use_extension) so active keyboard group selects Cyrillic/other layouts; honor LANGUAGE/LC_MESSAGES even with LC_ALL=C.UTF-8 and bundle reference catalogs as .mo fallback.
 

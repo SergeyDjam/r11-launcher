@@ -13,6 +13,35 @@
   (расширения отложены): ручная проверка базовых сценариев в реальном DE/R11.1,
   переводы новых строк, 300ms opacity-анимация булавки, DnD-полировка, RPM.
 
+## [0.47.0] - 2026-12-22
+
+CI адаптирован под `r11-launcher`.
+
+### Added
+
+- **GitHub Actions CI (`.github/workflows/ci.yml`):**
+  - `test` на Ubuntu: `cargo fmt --check`, сборка workspace,
+    `dbus-run-session -- cargo test --workspace --release --locked`
+    (D-Bus/tray-тесты выполняются на реальной сессионной шине) и
+    `clippy --workspace --all-targets --locked -- -D warnings`;
+  - `build-gnu`: кросс-сборки `x86_64`, `i686`, `aarch64`
+    (`r11-launcher` и `r11-mo-compile`) с установкой линкеров
+    (`gcc-multilib`, `gcc-aarch64-linux-gnu`);
+  - `build-musl-static`: статические сборки через `cross` для
+    `x86_64`, `i686`, `aarch64`, `armv7` musl;
+  - `build-alpine`: нативная musl-сборка и тесты в `alpine:3.24`;
+  - `release` по тегу `v*`: скачивает артефакты, формирует
+    `SHA256SUMS` и публикует GitHub Release; ждёт успешного `test` и
+    всех сборочных job'ов.
+- Артефакты CI — `r11-launcher-<target>` и `r11-mo-compile-<target>`;
+  rabf-специфичные job'ы (`native-tls-vendored`, self-hosted
+  riscv64/loongarch64, экспериментальные musl-цели) удалены.
+
+### Changed
+
+- Версия workspace, пакета и плагинов — `0.47.0`; обновлены
+  `packaging/r11-launcher.spec`, манифесты плагинов, документация и тесты.
+
 ## [0.46.0] - 2026-12-22
 
 Исправления: ввод кириллицы в поиске (раскладка XKB) и загрузка переводов.

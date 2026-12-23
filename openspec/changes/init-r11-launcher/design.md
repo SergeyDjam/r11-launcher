@@ -2,6 +2,15 @@
 
 Полное проектное описание — `docs/OPENSPEC.md` раздел 2 и `docs/TZ.md` раздел 3.
 
+## 0.47.0 additions
+
+- CI (`.github/workflows/ci.yml`): native `test` job (fmt, workspace
+  release build, `dbus-run-session -- cargo test --release --locked`,
+  clippy), GNU cross builds (x86_64/i686/aarch64), static musl builds
+  via `cross` (x86_64/i686/aarch64/armv7), native Alpine 3.24 build/tests,
+  and tag-triggered GitHub Release publishing both `r11-launcher` and
+  `r11-mo-compile` binaries per target plus `SHA256SUMS`.
+
 ## 0.46.0 additions
 
 - XKB layout input: `X11Window` negotiates XKB with

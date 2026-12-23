@@ -1,6 +1,6 @@
 id = "media-video"
 name = "Video playback"
-version = "0.46.0"
+version = "0.47.0"
 api_version = 1
 kind = "action"
 icon = "video-x-generic"
